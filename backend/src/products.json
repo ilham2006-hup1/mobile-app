@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "name": "Beige Shirt",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 4500,
+    "image": "/images/chemise-beige-man.png"
+  },
+  {
+    "id": 2,
+    "name": "Navy Shirt",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 4500,
+    "image": "/images/chemise-bleue-man.png"
+  },
+  {
+    "id": 3,
+    "name": "Black Shirt",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 4500,
+    "image": "/images/chemise-noir-man.png"
+  },
+  {
+    "id": 4,
+    "name": "White Shirt",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 4300,
+    "image": "/images/chemiseblanc-man.png"
+  },
+  {
+    "id": 5,
+    "name": "Beige Trousers",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 5500,
+    "image": "/images/pontalon-beigeman2.png"
+  },
+  {
+    "id": 6,
+    "name": "Classic Beige Trousers",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 5500,
+    "image": "/images/pontalon-man-beig.png"
+  },
+  {
+    "id": 7,
+    "name": "Grey-Beige Trousers",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 5600,
+    "image": "/images/pontalon-man-gris-beige.png"
+  },
+  {
+    "id": 8,
+    "name": "Classic Grey Blazer",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 9500,
+    "image": "/images/veste-classic-grisman.png"
+  },
+  {
+    "id": 9,
+    "name": "Classic Green Blazer",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 9500,
+    "image": "/images/veste-classic-man-green.png"
+  },
+  {
+    "id": 10,
+    "name": "Classic Navy Blazer",
+    "group": "Clothes",
+    "category": "Men",
+    "price": 9500,
+    "image": "/images/veste-classic-manblue.png"
+  },
+  {
+    "id": 11,
+    "name": "Blue Oversized Shirt",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 4500,
+    "image": "/images/chemise-bleue.png"
+  },
+  {
+    "id": 12,
+    "name": "Short Sleeve Blue Shirt",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 4200,
+    "image": "/images/chemise-courte-bleu.png"
+  },
+  {
+    "id": 13,
+    "name": "White Satin Skirt",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 5000,
+    "image": "/images/jupe-blanc.png"
+  },
+  {
+    "id": 14,
+    "name": "Beige Wide Pants",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 5500,
+    "image": "/images/pntalon-beige.png"
+  },
+  {
+    "id": 15,
+    "name": "Black Wide Pants",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 5500,
+    "image": "/images/ponta.noir.png"
+  },
+  {
+    "id": 16,
+    "name": "Grey Wide Pants",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 5500,
+    "image": "/images/pontalon-gris.png"
+  },
+  {
+    "id": 17,
+    "name": "Brown Wide Pants",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 5500,
+    "image": "/images/pontalon-maron.png"
+  },
+  {
+    "id": 18,
+    "name": "Black Sleeveless Short Vest",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 4800,
+    "image": "/images/vest-courte-noirsansmanche.png"
+  },
+  {
+    "id": 19,
+    "name": "Beige Sleeveless Vest",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 6200,
+    "image": "/images/veste-beig-sansmanche.png"
+  },
+  {
+    "id": 20,
+    "name": "Beige Blazer",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 7500,
+    "image": "/images/veste-beige-blanc.png"
+  },
+  {
+    "id": 21,
+    "name": "Short Off-White Blazer",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 7200,
+    "image": "/images/veste-court-blanccasse.png"
+  },
+  {
+    "id": 22,
+    "name": "Cream Blazer",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 7200,
+    "image": "/images/veste-creme.png"
+  },
+  {
+    "id": 23,
+    "name": "Short Grey Vest",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 4500,
+    "image": "/images/veste-gris-courte.png"
+  },
+  {
+    "id": 24,
+    "name": "Black Blazer",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 7800,
+    "image": "/images/veste-noir.png"
+  },
+  {
+    "id": 25,
+    "name": "White Blazer",
+    "group": "Clothes",
+    "category": "Women",
+    "price": 7800,
+    "image": "/images/veste-blanc.png"
+  },
+  {
+    "id": 26,
+    "name": "Men White Sneakers",
+    "group": "Shoes",
+    "category": "Men",
+    "price": 3800,
+    "image": "/images/basket-man.png"
+  },
+  {
+    "id": 27,
+    "name": "Beige Loafers",
+    "group": "Shoes",
+    "category": "Men",
+    "price": 6500,
+    "image": "/images/sheos-man-beige.png"
+  },
+  {
+    "id": 28,
+    "name": "Brown Leather Shoes",
+    "group": "Shoes",
+    "category": "Men",
+    "price": 7500,
+    "image": "/images/sheos-maron-man.png"
+  },
+  {
+    "id": 29,
+    "name": "Black Loafers",
+    "group": "Shoes",
+    "category": "Men",
+    "price": 6900,
+    "image": "/images/sheos-noir.png"
+  },
+  {
+    "id": 30,
+    "name": "Black Derby Shoes",
+    "group": "Shoes",
+    "category": "Men",
+    "price": 7200,
+    "image": "/images/sheos-noir2.png"
+  },
+  {
+    "id": 31,
+    "name": "White Ballerinas",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 3500,
+    "image": "/images/balrein-blanc.png"
+  },
+  {
+    "id": 32,
+    "name": "Beige Boots",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 6500,
+    "image": "/images/boot-beige.png"
+  },
+  {
+    "id": 33,
+    "name": "Brown Boots",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 6500,
+    "image": "/images/boot-maron.png"
+  },
+  {
+    "id": 34,
+    "name": "Black Boots",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 5500,
+    "image": "/images/bootnoirwomen.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Classic Women Shoes",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 2800,
+    "image": "/images/classicfemmesheos.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Classic Beige Flats",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 3200,
+    "image": "/images/sheos-classic-plat-beige.png"
+  },
+  {
+    "id": 37,
+    "name": "Beige Heels",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 6900,
+    "image": "/images/talon-beig.png"
+  },
+  {
+    "id": 38,
+    "name": "Black Heels",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 6900,
+    "image": "/images/talon-noir.png"
+  },
+  {
+    "id": 39,
+    "name": "Black & Red Sole Heels",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 8900,
+    "image": "/images/talon-noir-rouge.png"
+  },
+  {
+    "id": 40,
+    "name": "Red Patent Heels",
+    "group": "Shoes",
+    "category": "Women",
+    "price": 8500,
+    "image": "/images/woman-red-hells.png"
+  },
+  {
+    "id": 41,
+    "name": "Men Black Bag",
+    "group": "Accessories",
+    "category": "Bags",
+    "price": 4500,
+    "image": "/images/bag-man.png"
+  },
+  {
+    "id": 42,
+    "name": "Men Bag & Wallet Set",
+    "group": "Accessories",
+    "category": "Bags",
+    "price": 5800,
+    "image": "/images/bag-men-andwallet.png"
+  },
+  {
+    "id": 43,
+    "name": "Beige Bag",
+    "group": "Accessories",
+    "category": "Bags",
+    "price": 3500,
+    "image": "/images/sac-beig.png"
+  },
+  {
+    "id": 44,
+    "name": "Brown Bag",
+    "group": "Accessories",
+    "category": "Bags",
+    "price": 2900,
+    "image": "/images/sac-maron.png"
+  },
+  {
+    "id": 45,
+    "name": "Black Bag",
+    "group": "Accessories",
+    "category": "Bags",
+    "price": 4200,
+    "image": "/images/sac-noir.png"
+  },
+  {
+    "id": 46,
+    "name": "Golden Sunglasses",
+    "group": "Accessories",
+    "category": "Glasses",
+    "price": 2200,
+    "image": "/images/lunette-golden.png"
+  },
+  {
+    "id": 47,
+    "name": "Golden Black Sunglasses",
+    "group": "Accessories",
+    "category": "Glasses",
+    "price": 2400,
+    "image": "/images/lunette-golden-noir.png"
+  },
+  {
+    "id": 48,
+    "name": "Golden Oval Sunglasses",
+    "group": "Accessories",
+    "category": "Glasses",
+    "price": 2400,
+    "image": "/images/lunette-golden-ovale.png"
+  },
+  {
+    "id": 49,
+    "name": "Black Sunglasses",
+    "group": "Accessories",
+    "category": "Glasses",
+    "price": 2000,
+    "image": "/images/lunette-noir.png"
+  },
+  {
+    "id": 50,
+    "name": "Gold Bracelet",
+    "group": "Accessories",
+    "category": "Jewelry",
+    "price": 6000,
+    "image": "/images/cartier.png"
+  },
+  {
+    "id": 51,
+    "name": "Golden Watch",
+    "group": "Accessories",
+    "category": "Jewelry",
+    "price": 4500,
+    "image": "/images/watchgolden.png"
+  },
+  {
+    "id": 52,
+    "name": "Brown Watch",
+    "group": "Accessories",
+    "category": "Jewelry",
+    "price": 2500,
+    "image": "/images/brownwatche.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Black Watch",
+    "group": "Accessories",
+    "category": "Jewelry",
+    "price": 3000,
+    "image": "/images/watch-noir.png"
+  },
+  {
+    "id": 54,
+    "name": "Brown Belt",
+    "group": "Accessories",
+    "category": "Others",
+    "price": 1800,
+    "image": "/images/senture-maron.png"
+  },
+  {
+    "id": 55,
+    "name": "Black Belt",
+    "group": "Accessories",
+    "category": "Others",
+    "price": 1800,
+    "image": "/images/senture-noir.png"
+  },
+  {
+    "id": 56,
+    "name": "Men Brown Belt",
+    "group": "Accessories",
+    "category": "Others",
+    "price": 2000,
+    "image": "/images/senture-maron-man.png"
+  },
+  {
+    "id": 57,
+    "name": "Men Black Belt",
+    "group": "Accessories",
+    "category": "Others",
+    "price": 2000,
+    "image": "/images/senture-noir2.png"
+  },
+  {
+    "id": 58,
+    "name": "Black Tie",
+    "group": "Accessories",
+    "category": "Others",
+    "price": 1500,
+    "image": "/images/cravatte-noir.png"
+  },
+  {
+    "id": 59,
+    "name": "Red Tie",
+    "group": "Accessories",
+    "category": "Others",
+    "price": 1500,
+    "image": "/images/cravatte-rouge.png"
+  },
+  {
+    "id": 60,
+    "name": "Black Leather Wallet",
+    "group": "Accessories",
+    "category": "Others",
+    "price": 2500,
+    "image": "/images/wallet.png"
+  }
+]
